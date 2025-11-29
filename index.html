@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Presentación — Proyecto Red Neuronal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="card header-card">
+      <h1 class="title">Proyecto: Red Neuronal Simple</h1>
+      <p class="subtitle">Clasificación con una red neuronal básica — entrega de proyecto</p>
+    </header>
+
+    <section class="card content-card">
+      <h2>Objetivo</h2>
+      <p>
+        Construir y presentar una red neuronal simple (mínimo una capa oculta) usando Python y
+        Keras/TensorFlow. El flujo incluye entrenamiento, evaluación y una aplicación simple para
+        realizar predicciones con el modelo entrenado.
+      </p>
+
+      <h2>Integrantes</h2>
+      <ul class="members">
+        <li>Alejandro Villoria</li>
+      </ul>
+
+      <h2>Instrucciones rápidas</h2>
+      <ol>
+        <li>Entrenar el modelo ejecutando <code>python train.py</code> en el entorno virtual.</li>
+        <li>Usar la app CLI: <code>python app_cli.py --manual 5.1 3.5 1.4 0.2</code></li>
+        <li>O abrir la GUI con <code>python app_gui.py</code> (opcional).</li>
+      </ol>
+
+      <div class="buttons-row">
+        <button class="btn primary" id="btn1">Mostrar mensaje 1</button>
+        <button class="btn secondary" id="btn2">Mostrar mensaje 2</button>
+      </div>
+
+    </section>
+
+    <footer class="card footer-card">
+      <p>Nombre: Alejandro Villoria</p>
+      <p>Fecha: 29/11/2025</p>
+    </footer>
+  </main>
+
+  <script>
+    // Función que muestra el mensaje requerido
+    function showWelcome() {
+      alert('Bienvenido a la Red Neuronal');
+    }
+
+    // Vincular botones
+    document.getElementById('btn1').addEventListener('click', showWelcome);
+    document.getElementById('btn2').addEventListener('click', showWelcome);
+  </script>
+</body>
+</html>

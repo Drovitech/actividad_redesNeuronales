@@ -1,0 +1,126 @@
+:root {
+  --azul-oscuro: #0b3d91;
+  --blanco: #ffffff;
+  --gris-claro: #f2f4f7;
+  --gris-texto: #4b5563;
+  --radio: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', Arial, sans-serif;
+  background-color: var(--gris-claro);
+  color: var(--gris-texto); 
+}
+
+.container {
+  max-width: 980px;
+  margin: 32px auto;
+  padding: 20px;
+}
+
+.card {
+  background-color: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: 0 6px 18px rgba(11, 61, 145, 0.06);
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.header-card {
+  border-left: 6px solid var(--azul-oscuro);
+}
+
+.title {
+  margin: 0 0 6px 0;
+  font-size: 28px;
+  color: var(--azul-oscuro);
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--gris-texto);
+  font-weight: 400;
+}
+
+.content-card h2 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  color: var(--azul-oscuro);
+}
+
+.content-card p,
+.content-card li,
+.content-card ol {
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.members {
+  padding-left: 18px;
+}
+
+.buttons-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+.btn:focus {
+  outline: 3px solid rgba(11, 61, 145, 0.18);
+}
+
+.primary {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+.secondary {
+  background-color: transparent;
+  color: var(--azul-oscuro);
+  border: 2px solid var(--azul-oscuro);
+}
+
+/* Efecto hover: ligero levantamiento y sombreado */
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(11, 61, 145, 0.12);
+  opacity: 0.98;
+}
+
+.footer-card {
+  text-align: center;
+  font-size: 14px;
+  color: var(--gris-texto);
+}
+
+/* Responsividad básica */
+@media (max-width: 600px) {
+  .container {
+    padding: 12px;
+    margin: 14px;
+  }
+
+  .buttons-row {
+    flex-direction: column;
+  }
+}
